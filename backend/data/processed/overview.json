@@ -1,0 +1,404 @@
+{
+  "total_reviews": 4200,
+  "total_themes": 14,
+  "total_opportunities": 11,
+  "total_segments": 12,
+  "source_breakdown": {
+    "playstore": 1880,
+    "appstore": 1033,
+    "reddit": 1287
+  },
+  "sentiment_breakdown": {
+    "neutral": 1583,
+    "positive": 721,
+    "negative": 1896
+  },
+  "top_problems": [
+    {
+      "title": "Price sensitivity blocking exploration: care, personal care, personal",
+      "frequency": 511,
+      "severity": 0.458,
+      "confidence": 0.97,
+      "theme_id": "theme_09"
+    },
+    {
+      "title": "Assortment / availability gaps: beverages, snacks, beauty",
+      "frequency": 308,
+      "severity": 0.759,
+      "confidence": 0.97,
+      "theme_id": "theme_03"
+    },
+    {
+      "title": "Delivery & fulfillment friction: items, delivery, care",
+      "frequency": 306,
+      "severity": 0.606,
+      "confidence": 0.97,
+      "theme_id": "theme_02"
+    },
+    {
+      "title": "Product discovery friction: know, search, products",
+      "frequency": 410,
+      "severity": 0.413,
+      "confidence": 0.97,
+      "theme_id": "theme_08"
+    },
+    {
+      "title": "Delivery & fulfillment friction: delivery, category, grocery",
+      "frequency": 206,
+      "severity": 0.813,
+      "confidence": 0.905,
+      "theme_id": "theme_10"
+    },
+    {
+      "title": "Choice overload & decision fatigue: open, new, category",
+      "frequency": 614,
+      "severity": 0.263,
+      "confidence": 0.97,
+      "theme_id": "theme_05"
+    }
+  ],
+  "top_opportunities": [
+    {
+      "opportunity_id": "opp_00_theme_09",
+      "statement": "Opportunity to address economic thresholds that make small exploratory baskets unattractive relative to core grocery baskets.",
+      "confidence": 0.95,
+      "impact": "High — adjacent demand likely among Pet Owners, Frequent users",
+      "segments": [
+        "Pet Owners",
+        "Budget-conscious users",
+        "Students",
+        "Frequent users"
+      ]
+    },
+    {
+      "opportunity_id": "opp_01_theme_03",
+      "statement": "Opportunity to investigate the unmet need underneath 'Assortment / availability gaps: beverages, snacks, beauty' as a driver of limited new-category purchasing.",
+      "confidence": 0.95,
+      "impact": "High — adjacent demand likely among Pet Owners, Frequent users",
+      "segments": [
+        "Pet Owners",
+        "Budget-conscious users",
+        "Parents",
+        "Working Professionals"
+      ]
+    },
+    {
+      "opportunity_id": "opp_02_theme_02",
+      "statement": "Opportunity to understand how fulfillment reliability in non-core categories shapes future exploration willingness.",
+      "confidence": 0.95,
+      "impact": "High — adjacent demand likely among Pet Owners, Frequent users",
+      "segments": [
+        "Working Professionals",
+        "Students",
+        "Frequent users",
+        "Families"
+      ]
+    },
+    {
+      "opportunity_id": "opp_03_theme_08",
+      "statement": "Opportunity to support users who cannot name products yet but want to evaluate a new category.",
+      "confidence": 0.95,
+      "impact": "Medium — adjacent demand likely among Pet Owners, Frequent users",
+      "segments": [
+        "Parents",
+        "Health-conscious users",
+        "Frequent users",
+        "Working Professionals"
+      ]
+    },
+    {
+      "opportunity_id": "opp_04_theme_10",
+      "statement": "Opportunity to understand how fulfillment reliability in non-core categories shapes future exploration willingness.",
+      "confidence": 0.95,
+      "impact": "High — adjacent demand likely among Pet Owners, Frequent users",
+      "segments": [
+        "Pet Owners",
+        "Budget-conscious users",
+        "Heavy shoppers",
+        "Working Professionals"
+      ]
+    },
+    {
+      "opportunity_id": "opp_05_theme_05",
+      "statement": "Opportunity to investigate cognitive load as a hidden tax on category exploration.",
+      "confidence": 0.95,
+      "impact": "Medium — adjacent demand likely among Pet Owners, Frequent users",
+      "segments": [
+        "Pet Owners",
+        "Working Professionals",
+        "Frequent users",
+        "Families"
+      ]
+    }
+  ],
+  "category_discovery_barriers": [
+    {
+      "theme": "Price sensitivity blocking exploration: care, personal care, personal",
+      "frequency": 511,
+      "severity": 0.458,
+      "confidence": 0.97
+    },
+    {
+      "theme": "Product discovery friction: know, search, products",
+      "frequency": 410,
+      "severity": 0.413,
+      "confidence": 0.97
+    },
+    {
+      "theme": "Choice overload & decision fatigue: open, new, category",
+      "frequency": 614,
+      "severity": 0.263,
+      "confidence": 0.97
+    },
+    {
+      "theme": "Trust barriers in new categories: baby, care, try",
+      "frequency": 307,
+      "severity": 0.404,
+      "confidence": 0.97
+    },
+    {
+      "theme": "Recommendation relevance gaps: impulse, care, snacks",
+      "frequency": 205,
+      "severity": 0.6,
+      "confidence": 0.904
+    },
+    {
+      "theme": "Product discovery friction: pet, care, order",
+      "frequency": 205,
+      "severity": 0.383,
+      "confidence": 0.904
+    },
+    {
+      "theme": "Trust barriers in new categories: need, care, personal",
+      "frequency": 205,
+      "severity": 0.248,
+      "confidence": 0.904
+    },
+    {
+      "theme": "Habit-locked category repeat behaviour: household, beauty, cleaners",
+      "frequency": 307,
+      "severity": 0.133,
+      "confidence": 0.97
+    }
+  ],
+  "shopping_habit_insights": [
+    {
+      "label": "Reviews with habit language",
+      "value": 1026,
+      "share": 0.244
+    },
+    {
+      "label": "Repeat shopping intent",
+      "value": 1611,
+      "share": 0.384
+    },
+    {
+      "label": "Explore shopping intent",
+      "value": 607,
+      "share": 0.145
+    }
+  ],
+  "user_segments": [
+    {
+      "name": "Pet Owners",
+      "size": 2228,
+      "willingness_to_experiment": "Medium"
+    },
+    {
+      "name": "Frequent users",
+      "size": 1356,
+      "willingness_to_experiment": "Medium"
+    },
+    {
+      "name": "Working Professionals",
+      "size": 1137,
+      "willingness_to_experiment": "Medium"
+    },
+    {
+      "name": "Families",
+      "size": 1006,
+      "willingness_to_experiment": "Low"
+    },
+    {
+      "name": "Parents",
+      "size": 988,
+      "willingness_to_experiment": "Medium"
+    },
+    {
+      "name": "Budget-conscious users",
+      "size": 722,
+      "willingness_to_experiment": "Low"
+    },
+    {
+      "name": "Health-conscious users",
+      "size": 721,
+      "willingness_to_experiment": "Medium"
+    },
+    {
+      "name": "Students",
+      "size": 514,
+      "willingness_to_experiment": "High"
+    },
+    {
+      "name": "New users",
+      "size": 307,
+      "willingness_to_experiment": "High"
+    },
+    {
+      "name": "Heavy shoppers",
+      "size": 307,
+      "willingness_to_experiment": "Low"
+    },
+    {
+      "name": "General shoppers",
+      "size": 145,
+      "willingness_to_experiment": "Low"
+    },
+    {
+      "name": "Occasional shoppers",
+      "size": 102,
+      "willingness_to_experiment": "Medium"
+    }
+  ],
+  "confidence_heatmap": [
+    {
+      "theme": "Price sensitivity blocking exploration: care, personal care, personal",
+      "theme_id": "theme_09",
+      "Pet Owners": 0.818,
+      "Frequent users": 0.233,
+      "Working Professionals": 0.204,
+      "Families": 0.153,
+      "Parents": 0.076,
+      "Budget-conscious users": 0.458,
+      "Health-conscious users": 0.07,
+      "Students": 0.252
+    },
+    {
+      "theme": "Assortment / availability gaps: beverages, snacks, beauty",
+      "theme_id": "theme_03",
+      "Pet Owners": 0.406,
+      "Frequent users": 0.24,
+      "Working Professionals": 0.269,
+      "Families": 0.159,
+      "Parents": 0.373,
+      "Budget-conscious users": 0.386,
+      "Health-conscious users": 0.068,
+      "Students": 0.078
+    },
+    {
+      "theme": "Delivery & fulfillment friction: items, delivery, care",
+      "theme_id": "theme_02",
+      "Pet Owners": 0.082,
+      "Frequent users": 0.252,
+      "Working Professionals": 0.487,
+      "Families": 0.167,
+      "Parents": 0.095,
+      "Budget-conscious users": 0.065,
+      "Health-conscious users": 0.108,
+      "Students": 0.363
+    },
+    {
+      "theme": "Product discovery friction: know, search, products",
+      "theme_id": "theme_08",
+      "Pet Owners": 0.08,
+      "Frequent users": 0.232,
+      "Working Professionals": 0.224,
+      "Families": 0.141,
+      "Parents": 0.537,
+      "Budget-conscious users": 0.095,
+      "Health-conscious users": 0.32,
+      "Students": 0.083
+    },
+    {
+      "theme": "Delivery & fulfillment friction: delivery, category, grocery",
+      "theme_id": "theme_10",
+      "Pet Owners": 1.0,
+      "Frequent users": 0.218,
+      "Working Professionals": 0.233,
+      "Families": 0.184,
+      "Parents": 0.053,
+      "Budget-conscious users": 0.539,
+      "Health-conscious users": 0.068,
+      "Students": 0.078
+    },
+    {
+      "theme": "Choice overload & decision fatigue: open, new, category",
+      "theme_id": "theme_05",
+      "Pet Owners": 0.697,
+      "Frequent users": 0.352,
+      "Working Professionals": 0.365,
+      "Families": 0.277,
+      "Parents": 0.241,
+      "Budget-conscious users": 0.109,
+      "Health-conscious users": 0.091,
+      "Students": 0.077
+    },
+    {
+      "theme": "Trust barriers in new categories: baby, care, try",
+      "theme_id": "theme_12",
+      "Pet Owners": 0.384,
+      "Frequent users": 0.228,
+      "Working Professionals": 0.287,
+      "Families": 0.179,
+      "Parents": 0.678,
+      "Budget-conscious users": 0.065,
+      "Health-conscious users": 0.101,
+      "Students": 0.091
+    },
+    {
+      "theme": "Recommendation relevance gaps: impulse, care, snacks",
+      "theme_id": "theme_04",
+      "Pet Owners": 0.527,
+      "Frequent users": 0.244,
+      "Working Professionals": 0.215,
+      "Families": 0.151,
+      "Parents": 0.049,
+      "Budget-conscious users": 0.073,
+      "Health-conscious users": 0.541,
+      "Students": 0.078
+    }
+  ],
+  "product_questions_preview": [
+    {
+      "question_id": "q1",
+      "question": "Why do users repeatedly buy from the same categories?",
+      "confidence": 0.84
+    },
+    {
+      "question_id": "q2",
+      "question": "What prevents users from exploring new categories?",
+      "confidence": 0.86
+    },
+    {
+      "question_id": "q3",
+      "question": "How do users currently discover products?",
+      "confidence": 0.8
+    },
+    {
+      "question_id": "q4",
+      "question": "What role do shopping habits play?",
+      "confidence": 0.87
+    },
+    {
+      "question_id": "q5",
+      "question": "What information do users need before trying a new category?",
+      "confidence": 0.83
+    },
+    {
+      "question_id": "q6",
+      "question": "Which frustrations emerge repeatedly?",
+      "confidence": 0.85
+    },
+    {
+      "question_id": "q7",
+      "question": "Which user segments are most willing to experiment?",
+      "confidence": 0.77
+    },
+    {
+      "question_id": "q8",
+      "question": "What unmet needs consistently appear?",
+      "confidence": 0.82
+    }
+  ],
+  "business_goal": "Increase % of Monthly Active Customers who purchase from at least one NEW category every month"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "blinkit-discovery-engine-monorepo",
+  "private": true,
+  "scripts": {
+    "pipeline": "cd backend && .venv/Scripts/python -m pipeline.run_pipeline --target 4200",
+    "pipeline:live": "cd backend && .venv/Scripts/python -m pipeline.run_pipeline --live --target 4200",
+    "api": "cd backend && .venv/Scripts/uvicorn app.main:app --reload --port 8000",
+    "web": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build"
+  }
+}

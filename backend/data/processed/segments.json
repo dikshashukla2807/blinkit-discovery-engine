@@ -1,0 +1,617 @@
+[
+  {
+    "segment_id": "pet_owners",
+    "name": "Pet Owners",
+    "size": 2228,
+    "top_frustrations": [
+      "Price / fee friction",
+      "Hard to discover new categories",
+      "Out of stock in new categories",
+      "Delivery / fulfillment issues",
+      "Stuck in reorder habit loops"
+    ],
+    "discovery_behaviour": "Actively talks about discovery but reports friction finding adjacent categories.",
+    "shopping_behaviour": "Strong repeat / habit orientation around a narrow set of categories.",
+    "pain_points": [
+      "Price / fee friction",
+      "Hard to discover new categories",
+      "Out of stock in new categories",
+      "Delivery / fulfillment issues",
+      "Stuck in reorder habit loops"
+    ],
+    "opportunities": [
+      "Segment shows conditional openness to new categories — validate triggers in interviews.",
+      "Economic thresholds may determine whether exploration converts to first purchase."
+    ],
+    "willingness_to_experiment": "Medium",
+    "evidence_reviews": [
+      {
+        "review_id": "seed-playstore-00000",
+        "source": "playstore",
+        "text": "I always order the same grocery essentials on Blinkit app. Never bother looking at other categories because I just want my regular list done fast. Context: Pune, often buying baby products. Observation #1: came up while reordering staples.",
+        "rating": 3.0
+      },
+      {
+        "review_id": "seed-playstore-00001",
+        "source": "playstore",
+        "text": "My Blinkit app orders are basically milk, bread, eggs every week. I don't explore pet care or baby stuff even though they are on the app. Happens every weekend order. Context: Bangalore, often buying dairy. Observation #2: more obvious on weekend shops.",
+        "rating": 4.0
+      },
+      {
+        "review_id": "seed-playstore-00004",
+        "source": "playstore",
+        "text": "Hard to discover new categories on the app. Everything looks like grocery. I didn't know they had decent pet care until a friend told me. In Delhi NCR stock is inconsistent. Context: Chennai, often buying electronics accessories. Observation #5: more obvious on weekend shops.",
+        "rating": 2.0
+      },
+      {
+        "review_id": "seed-playstore-00007",
+        "source": "playstore",
+        "text": "Homepage is cluttered. Too many banners. I can't tell which categories are worth trying beyond my usual aisle. Especially on weekdays. Context: Noida, often buying household. Observation #8: realized after talking to friends.",
+        "rating": 2.0
+      }
+    ]
+  },
+  {
+    "segment_id": "frequent_users",
+    "name": "Frequent users",
+    "size": 1356,
+    "top_frustrations": [
+      "Hard to discover new categories",
+      "Stuck in reorder habit loops",
+      "Price / fee friction",
+      "Delivery / fulfillment issues",
+      "Trust / information gaps"
+    ],
+    "discovery_behaviour": "Actively talks about discovery but reports friction finding adjacent categories.",
+    "shopping_behaviour": "Strong repeat / habit orientation around a narrow set of categories.",
+    "pain_points": [
+      "Hard to discover new categories",
+      "Stuck in reorder habit loops",
+      "Price / fee friction",
+      "Delivery / fulfillment issues",
+      "Trust / information gaps"
+    ],
+    "opportunities": [
+      "Segment shows conditional openness to new categories — validate triggers in interviews.",
+      "Trust/information gaps appear to gate category trial for this segment.",
+      "Economic thresholds may determine whether exploration converts to first purchase."
+    ],
+    "willingness_to_experiment": "Medium",
+    "evidence_reviews": [
+      {
+        "review_id": "seed-playstore-00000",
+        "source": "playstore",
+        "text": "I always order the same grocery essentials on Blinkit app. Never bother looking at other categories because I just want my regular list done fast. Context: Pune, often buying baby products. Observation #1: came up while reordering staples.",
+        "rating": 3.0
+      },
+      {
+        "review_id": "seed-playstore-00001",
+        "source": "playstore",
+        "text": "My Blinkit app orders are basically milk, bread, eggs every week. I don't explore pet care or baby stuff even though they are on the app. Happens every weekend order. Context: Bangalore, often buying dairy. Observation #2: more obvious on weekend shops.",
+        "rating": 4.0
+      },
+      {
+        "review_id": "seed-playstore-00005",
+        "source": "playstore",
+        "text": "Search only works if I already know the product name. If I want to explore baby products I don't know where to start. Happens every weekend order. Context: Chennai, often buying health. Observation #6: came up while reordering staples.",
+        "rating": 2.0
+      },
+      {
+        "review_id": "seed-playstore-00008",
+        "source": "playstore",
+        "text": "I only find new products when they are on the deal of the day. Otherwise discovery feels random. Context: Gurgaon, often buying electronics accessories. Observation #9: came up while reordering staples.",
+        "rating": 3.0
+      }
+    ]
+  },
+  {
+    "segment_id": "working_professionals",
+    "name": "Working Professionals",
+    "size": 1137,
+    "top_frustrations": [
+      "Price / fee friction",
+      "Hard to discover new categories",
+      "Delivery / fulfillment issues",
+      "Out of stock in new categories",
+      "Trust / information gaps"
+    ],
+    "discovery_behaviour": "Actively talks about discovery but reports friction finding adjacent categories.",
+    "shopping_behaviour": "Mixed behaviour — situational browsing without consistent cross-category expansion.",
+    "pain_points": [
+      "Price / fee friction",
+      "Hard to discover new categories",
+      "Delivery / fulfillment issues",
+      "Out of stock in new categories",
+      "Trust / information gaps"
+    ],
+    "opportunities": [
+      "Segment shows conditional openness to new categories — validate triggers in interviews.",
+      "Trust/information gaps appear to gate category trial for this segment.",
+      "Economic thresholds may determine whether exploration converts to first purchase."
+    ],
+    "willingness_to_experiment": "Medium",
+    "evidence_reviews": [
+      {
+        "review_id": "seed-playstore-00007",
+        "source": "playstore",
+        "text": "Homepage is cluttered. Too many banners. I can't tell which categories are worth trying beyond my usual aisle. Especially on weekdays. Context: Noida, often buying household. Observation #8: realized after talking to friends.",
+        "rating": 2.0
+      },
+      {
+        "review_id": "seed-playstore-00018",
+        "source": "playstore",
+        "text": "Late night delivery is great for chips but personal care items keep getting substituted without asking. Friends on Reddit said the same. Context: Pune, often buying beauty. Observation #19: noticed during weekday rush.",
+        "rating": 2.0
+      },
+      {
+        "review_id": "seed-playstore-00019",
+        "source": "playstore",
+        "text": "10 minute delivery promise is why I reopen Blinkit, but I don't explore because I'm always in a rush. Context: Delhi, often buying electronics accessories. Observation #20: noticed during weekday rush.",
+        "rating": 4.0
+      },
+      {
+        "review_id": "seed-playstore-00022",
+        "source": "playstore",
+        "text": "I impulse buy snacks from the carousel but never impulse explore pet care. Those cards don't show up. In Delhi NCR stock is inconsistent. Context: Noida, often buying pet care. Observation #23: noticed during weekday rush.",
+        "rating": 4.0
+      }
+    ]
+  },
+  {
+    "segment_id": "families",
+    "name": "Families",
+    "size": 1006,
+    "top_frustrations": [
+      "Price / fee friction",
+      "Hard to discover new categories",
+      "Stuck in reorder habit loops",
+      "Delivery / fulfillment issues",
+      "Out of stock in new categories"
+    ],
+    "discovery_behaviour": "Low explicit discovery behaviour; shopping appears mission-driven.",
+    "shopping_behaviour": "Strong repeat / habit orientation around a narrow set of categories.",
+    "pain_points": [
+      "Price / fee friction",
+      "Hard to discover new categories",
+      "Stuck in reorder habit loops",
+      "Delivery / fulfillment issues",
+      "Out of stock in new categories"
+    ],
+    "opportunities": [
+      "Economic thresholds may determine whether exploration converts to first purchase."
+    ],
+    "willingness_to_experiment": "Low",
+    "evidence_reviews": [
+      {
+        "review_id": "seed-playstore-00007",
+        "source": "playstore",
+        "text": "Homepage is cluttered. Too many banners. I can't tell which categories are worth trying beyond my usual aisle. Especially on weekdays. Context: Noida, often buying household. Observation #8: realized after talking to friends.",
+        "rating": 2.0
+      },
+      {
+        "review_id": "seed-playstore-00017",
+        "source": "playstore",
+        "text": "Pet litter always unavailable in my slot. Delivery is fast for groceries but category depth is weak. Friends on Reddit said the same. Context: Delhi, often buying household. Observation #18: more obvious on weekend shops.",
+        "rating": 2.0
+      },
+      {
+        "review_id": "seed-playstore-00034",
+        "source": "playstore",
+        "text": "Pet care section mein brands kam hain. Trust nahi hota order karne ka. Especially on weekdays. Context: Pune, often buying household. Observation #35: clear when comparing with offline stores.",
+        "rating": 3.0
+      },
+      {
+        "review_id": "seed-playstore-00037",
+        "source": "playstore",
+        "text": "Repeat purchases are easy with reorder. Exploring a new category has no similar shortcut. My flatmates feel the same. Context: Bangalore, often buying pet care. Observation #38: clear when comparing with offline stores.",
+        "rating": 3.0
+      }
+    ]
+  },
+  {
+    "segment_id": "parents",
+    "name": "Parents",
+    "size": 988,
+    "top_frustrations": [
+      "Hard to discover new categories",
+      "Out of stock in new categories",
+      "Trust / information gaps",
+      "Price / fee friction",
+      "Search requires prior knowledge"
+    ],
+    "discovery_behaviour": "Actively talks about discovery but reports friction finding adjacent categories.",
+    "shopping_behaviour": "Mixed behaviour — situational browsing without consistent cross-category expansion.",
+    "pain_points": [
+      "Hard to discover new categories",
+      "Out of stock in new categories",
+      "Trust / information gaps",
+      "Price / fee friction",
+      "Search requires prior knowledge"
+    ],
+    "opportunities": [
+      "Segment shows conditional openness to new categories — validate triggers in interviews.",
+      "Trust/information gaps appear to gate category trial for this segment.",
+      "Economic thresholds may determine whether exploration converts to first purchase."
+    ],
+    "willingness_to_experiment": "Medium",
+    "evidence_reviews": [
+      {
+        "review_id": "seed-playstore-00000",
+        "source": "playstore",
+        "text": "I always order the same grocery essentials on Blinkit app. Never bother looking at other categories because I just want my regular list done fast. Context: Pune, often buying baby products. Observation #1: came up while reordering staples.",
+        "rating": 3.0
+      },
+      {
+        "review_id": "seed-playstore-00001",
+        "source": "playstore",
+        "text": "My Blinkit app orders are basically milk, bread, eggs every week. I don't explore pet care or baby stuff even though they are on the app. Happens every weekend order. Context: Bangalore, often buying dairy. Observation #2: more obvious on weekend shops.",
+        "rating": 4.0
+      },
+      {
+        "review_id": "seed-playstore-00005",
+        "source": "playstore",
+        "text": "Search only works if I already know the product name. If I want to explore baby products I don't know where to start. Happens every weekend order. Context: Chennai, often buying health. Observation #6: came up while reordering staples.",
+        "rating": 2.0
+      },
+      {
+        "review_id": "seed-playstore-00030",
+        "source": "playstore",
+        "text": "Actually discovered pet treats through a Blinkit recommendation and now order monthly. Discovery can work. Context: Delhi, often buying baby products. Observation #31: came up while reordering staples.",
+        "rating": 5.0
+      }
+    ]
+  },
+  {
+    "segment_id": "budget_conscious_users",
+    "name": "Budget-conscious users",
+    "size": 722,
+    "top_frustrations": [
+      "Price / fee friction",
+      "Delivery / fulfillment issues",
+      "Stuck in reorder habit loops",
+      "Out of stock in new categories",
+      "Hard to discover new categories"
+    ],
+    "discovery_behaviour": "Low explicit discovery behaviour; shopping appears mission-driven.",
+    "shopping_behaviour": "Strong repeat / habit orientation around a narrow set of categories.",
+    "pain_points": [
+      "Price / fee friction",
+      "Delivery / fulfillment issues",
+      "Stuck in reorder habit loops",
+      "Out of stock in new categories",
+      "Hard to discover new categories"
+    ],
+    "opportunities": [
+      "Economic thresholds may determine whether exploration converts to first purchase."
+    ],
+    "willingness_to_experiment": "Low",
+    "evidence_reviews": [
+      {
+        "review_id": "seed-playstore-00013",
+        "source": "playstore",
+        "text": "Prices for non-grocery categories feel higher than offline. I compare pet care and personal care and drop them from cart. On salary week I'm more open to try. Context: Chennai, often buying snacks. Observation #14: realized after talking to friends.",
+        "rating": 2.0
+      },
+      {
+        "review_id": "seed-playstore-00015",
+        "source": "playstore",
+        "text": "Delivery fee makes small basket of new category items not worth it. So I only order when grocery cart is already full. Friends on Reddit said the same. Context: Pune, often buying home decor. Observation #16: clear when comparing with offline stores.",
+        "rating": 2.0
+      },
+      {
+        "review_id": "seed-playstore-00056",
+        "source": "playstore",
+        "text": "Delivery fee makes small basket of new category items not worth it. So I only order when grocery cart is already full. Happens every weekend order. Context: Bangalore, often buying home decor. Observation #57: realized after talking to friends.",
+        "rating": 1.0
+      },
+      {
+        "review_id": "seed-playstore-00059",
+        "source": "playstore",
+        "text": "Late night delivery is great for chips but personal care items keep getting substituted without asking. Compared to Zepto/Instamart experience too. Context: Noida, often buying beauty. Observation #60: clear when comparing with offline stores.",
+        "rating": 2.0
+      }
+    ]
+  },
+  {
+    "segment_id": "health_conscious_users",
+    "name": "Health-conscious users",
+    "size": 721,
+    "top_frustrations": [
+      "Hard to discover new categories",
+      "Search requires prior knowledge",
+      "Price / fee friction",
+      "Out of stock in new categories",
+      "Trust / information gaps"
+    ],
+    "discovery_behaviour": "Actively talks about discovery but reports friction finding adjacent categories.",
+    "shopping_behaviour": "Shows conditional willingness to experiment when trust, price, or info conditions are met.",
+    "pain_points": [
+      "Hard to discover new categories",
+      "Search requires prior knowledge",
+      "Price / fee friction",
+      "Out of stock in new categories",
+      "Trust / information gaps"
+    ],
+    "opportunities": [
+      "Segment shows conditional openness to new categories — validate triggers in interviews.",
+      "Trust/information gaps appear to gate category trial for this segment.",
+      "Economic thresholds may determine whether exploration converts to first purchase."
+    ],
+    "willingness_to_experiment": "Medium",
+    "evidence_reviews": [
+      {
+        "review_id": "seed-playstore-00005",
+        "source": "playstore",
+        "text": "Search only works if I already know the product name. If I want to explore baby products I don't know where to start. Happens every weekend order. Context: Chennai, often buying health. Observation #6: came up while reordering staples.",
+        "rating": 2.0
+      },
+      {
+        "review_id": "seed-playstore-00006",
+        "source": "playstore",
+        "text": "Recommendations keep showing me the same snacks I already buy. Never suggests personal care or health items I might need. After 11pm this gets worse. Context: Gurgaon, often buying personal care. Observation #7: seen across a few recent orders.",
+        "rating": 2.0
+      },
+      {
+        "review_id": "seed-playstore-00027",
+        "source": "playstore",
+        "text": "Health conscious — I want protein and supplements discovery but search keeps pushing chocolates. Friends on Reddit said the same. Context: Hyderabad, often buying electronics accessories. Observation #28: seen across a few recent orders.",
+        "rating": 2.0
+      },
+      {
+        "review_id": "seed-playstore-00053",
+        "source": "playstore",
+        "text": "Need clearer info on cold chain for dairy alternatives and health supplements before I expand beyond snacks. After 11pm this gets worse. Context: Pune, often buying beverages. Observation #54: seen across a few recent orders.",
+        "rating": 3.0
+      }
+    ]
+  },
+  {
+    "segment_id": "students",
+    "name": "Students",
+    "size": 514,
+    "top_frustrations": [
+      "Delivery / fulfillment issues",
+      "Hard to discover new categories",
+      "Price / fee friction",
+      "Stuck in reorder habit loops",
+      "Out of stock in new categories"
+    ],
+    "discovery_behaviour": "Low explicit discovery behaviour; shopping appears mission-driven.",
+    "shopping_behaviour": "Shows conditional willingness to experiment when trust, price, or info conditions are met.",
+    "pain_points": [
+      "Delivery / fulfillment issues",
+      "Hard to discover new categories",
+      "Price / fee friction",
+      "Stuck in reorder habit loops",
+      "Out of stock in new categories"
+    ],
+    "opportunities": [
+      "Segment shows conditional openness to new categories — validate triggers in interviews.",
+      "Economic thresholds may determine whether exploration converts to first purchase."
+    ],
+    "willingness_to_experiment": "High",
+    "evidence_reviews": [
+      {
+        "review_id": "seed-playstore-00002",
+        "source": "playstore",
+        "text": "I open Blinkit with a mental checklist of snacks and beverages. Once those are done I checkout. No time to browse new sections. On salary week I'm more open to try. Context: Noida, often buying personal care. Observation #3: realized after talking to friends.",
+        "rating": 3.0
+      },
+      {
+        "review_id": "seed-playstore-00010",
+        "source": "playstore",
+        "text": "For pet food I need brand info, ingredients and reviews before switching from Petshop. the app listings feel thin. On salary week I'm more open to try. Context: Gurgaon, often buying dairy. Observation #11: more obvious on weekend shops.",
+        "rating": 2.0
+      },
+      {
+        "review_id": "seed-playstore-00013",
+        "source": "playstore",
+        "text": "Prices for non-grocery categories feel higher than offline. I compare pet care and personal care and drop them from cart. On salary week I'm more open to try. Context: Chennai, often buying snacks. Observation #14: realized after talking to friends.",
+        "rating": 2.0
+      },
+      {
+        "review_id": "seed-playstore-00018",
+        "source": "playstore",
+        "text": "Late night delivery is great for chips but personal care items keep getting substituted without asking. Friends on Reddit said the same. Context: Pune, often buying beauty. Observation #19: noticed during weekday rush.",
+        "rating": 2.0
+      }
+    ]
+  },
+  {
+    "segment_id": "new_users",
+    "name": "New users",
+    "size": 307,
+    "top_frustrations": [
+      "Hard to discover new categories",
+      "Out of stock in new categories",
+      "Price / fee friction",
+      "Trust / information gaps"
+    ],
+    "discovery_behaviour": "Actively talks about discovery but reports friction finding adjacent categories.",
+    "shopping_behaviour": "Shows conditional willingness to experiment when trust, price, or info conditions are met.",
+    "pain_points": [
+      "Hard to discover new categories",
+      "Out of stock in new categories",
+      "Price / fee friction",
+      "Trust / information gaps"
+    ],
+    "opportunities": [
+      "Segment shows conditional openness to new categories — validate triggers in interviews.",
+      "Trust/information gaps appear to gate category trial for this segment.",
+      "Economic thresholds may determine whether exploration converts to first purchase."
+    ],
+    "willingness_to_experiment": "High",
+    "evidence_reviews": [
+      {
+        "review_id": "seed-playstore-00004",
+        "source": "playstore",
+        "text": "Hard to discover new categories on the app. Everything looks like grocery. I didn't know they had decent pet care until a friend told me. In Delhi NCR stock is inconsistent. Context: Chennai, often buying electronics accessories. Observation #5: more obvious on weekend shops.",
+        "rating": 2.0
+      },
+      {
+        "review_id": "seed-playstore-00023",
+        "source": "playstore",
+        "text": "Loyal to Blinkit for groceries. For anything new I still open Amazon or a specialty store first. In Delhi NCR stock is inconsistent. Context: Gurgaon, often buying home decor. Observation #24: came up while reordering staples.",
+        "rating": 4.0
+      },
+      {
+        "review_id": "seed-playstore-00045",
+        "source": "playstore",
+        "text": "Hard to discover new categories on Blinkit. Everything looks like grocery. I didn't know they had decent pet care until a friend told me. Context: Bangalore, often buying personal care. Observation #46: noticed during weekday rush.",
+        "rating": 2.0
+      },
+      {
+        "review_id": "seed-playstore-00066",
+        "source": "playstore",
+        "text": "As a new parent I'm willing to try baby products on Blinkit if ratings and brand authenticity are clear. After 11pm this gets worse. Context: Pune, often buying snacks. Observation #67: clear when comparing with offline stores.",
+        "rating": 3.0
+      }
+    ]
+  },
+  {
+    "segment_id": "heavy_shoppers",
+    "name": "Heavy shoppers",
+    "size": 307,
+    "top_frustrations": [
+      "Price / fee friction",
+      "Delivery / fulfillment issues",
+      "Out of stock in new categories"
+    ],
+    "discovery_behaviour": "Influenced by recommendations/carousels, which currently reinforce known categories.",
+    "shopping_behaviour": "Mixed behaviour — situational browsing without consistent cross-category expansion.",
+    "pain_points": [
+      "Price / fee friction",
+      "Delivery / fulfillment issues",
+      "Out of stock in new categories"
+    ],
+    "opportunities": [
+      "Economic thresholds may determine whether exploration converts to first purchase."
+    ],
+    "willingness_to_experiment": "Low",
+    "evidence_reviews": [
+      {
+        "review_id": "seed-playstore-00015",
+        "source": "playstore",
+        "text": "Delivery fee makes small basket of new category items not worth it. So I only order when grocery cart is already full. Friends on Reddit said the same. Context: Pune, often buying home decor. Observation #16: clear when comparing with offline stores.",
+        "rating": 2.0
+      },
+      {
+        "review_id": "seed-playstore-00030",
+        "source": "playstore",
+        "text": "Actually discovered pet treats through a Blinkit recommendation and now order monthly. Discovery can work. Context: Delhi, often buying baby products. Observation #31: came up while reordering staples.",
+        "rating": 5.0
+      },
+      {
+        "review_id": "seed-playstore-00056",
+        "source": "playstore",
+        "text": "Delivery fee makes small basket of new category items not worth it. So I only order when grocery cart is already full. Happens every weekend order. Context: Bangalore, often buying home decor. Observation #57: realized after talking to friends.",
+        "rating": 1.0
+      },
+      {
+        "review_id": "seed-playstore-00071",
+        "source": "playstore",
+        "text": "Actually discovered pet treats through a Blinkit recommendation and now order monthly. Discovery can work. In Bangalore this is very common. Context: Mumbai, often buying home decor. Observation #72: realized after talking to friends.",
+        "rating": 5.0
+      }
+    ]
+  },
+  {
+    "segment_id": "general_shoppers",
+    "name": "General shoppers",
+    "size": 145,
+    "top_frustrations": [
+      "Delivery / fulfillment issues",
+      "Stuck in reorder habit loops",
+      "Trust / information gaps",
+      "Out of stock in new categories",
+      "Hard to discover new categories"
+    ],
+    "discovery_behaviour": "Actively talks about discovery but reports friction finding adjacent categories.",
+    "shopping_behaviour": "Strong repeat / habit orientation around a narrow set of categories.",
+    "pain_points": [
+      "Delivery / fulfillment issues",
+      "Stuck in reorder habit loops",
+      "Trust / information gaps",
+      "Out of stock in new categories",
+      "Hard to discover new categories"
+    ],
+    "opportunities": [
+      "Trust/information gaps appear to gate category trial for this segment."
+    ],
+    "willingness_to_experiment": "Low",
+    "evidence_reviews": [
+      {
+        "review_id": "seed-playstore-00011",
+        "source": "playstore",
+        "text": "Personal care is hit or miss. Without shade/size guidance or return clarity I stick to grocery. Context: Mumbai, often buying beauty. Observation #12: seen across a few recent orders.",
+        "rating": 3.0
+      },
+      {
+        "review_id": "seed-playstore-00043",
+        "source": "playstore",
+        "text": "I open Blinkit with a mental checklist of snacks and beverages. Once those are done I checkout. No time to browse new sections. Friends on Reddit said the same. Context: Chennai, often buying dairy. Observation #44: seen across a few recent orders.",
+        "rating": 3.0
+      },
+      {
+        "review_id": "seed-playstore-00125",
+        "source": "playstore",
+        "text": "I open Blinkit app with a mental checklist of snacks and beverages. Once those are done I checkout. No time to browse new sections. After 11pm this gets worse. Context: Chennai, often buying beverages. Observation #126: clear when comparing with offline stores.",
+        "rating": 3.0
+      },
+      {
+        "review_id": "seed-playstore-00131",
+        "source": "playstore",
+        "text": "I only find new products when they are on the deal of the day. Otherwise discovery feels random. This has been true for months. Context: Delhi, often buying grocery. Observation #132: realized after talking to friends.",
+        "rating": 3.0
+      }
+    ]
+  },
+  {
+    "segment_id": "occasional_shoppers",
+    "name": "Occasional shoppers",
+    "size": 102,
+    "top_frustrations": [
+      "Price / fee friction",
+      "Stuck in reorder habit loops",
+      "Out of stock in new categories"
+    ],
+    "discovery_behaviour": "Primarily search-led; exploration depends on knowing product names already.",
+    "shopping_behaviour": "Strong repeat / habit orientation around a narrow set of categories.",
+    "pain_points": [
+      "Price / fee friction",
+      "Stuck in reorder habit loops",
+      "Out of stock in new categories"
+    ],
+    "opportunities": [
+      "Segment shows conditional openness to new categories — validate triggers in interviews.",
+      "Economic thresholds may determine whether exploration converts to first purchase."
+    ],
+    "willingness_to_experiment": "Medium",
+    "evidence_reviews": [
+      {
+        "review_id": "seed-playstore-00111",
+        "source": "playstore",
+        "text": "Occasional user. When I open Blinkit I don't know what is new in categories. Feels same every time. Friends on Reddit said the same. Context: Noida, often buying personal care. Observation #112: seen across a few recent orders.",
+        "rating": 3.0
+      },
+      {
+        "review_id": "seed-playstore-00152",
+        "source": "playstore",
+        "text": "Occasional user. When I open Blinkit app I don't know what is new in categories. Feels same every time. On salary week I'm more open to try. Context: Pune, often buying health. Observation #153: more obvious on weekend shops.",
+        "rating": 3.0
+      },
+      {
+        "review_id": "seed-playstore-00234",
+        "source": "playstore",
+        "text": "Occasional user. When I open Blinkit I don't know what is new in categories. Feels same every time. My flatmates feel the same. Context: Pune, often buying snacks. Observation #235: noticed during weekday rush.",
+        "rating": 3.0
+      },
+      {
+        "review_id": "seed-playstore-00275",
+        "source": "playstore",
+        "text": "Occasional user. When I open the app I don't know what is new in categories. Feels same every time. After 11pm this gets worse. Context: Gurgaon, often buying pet care. Observation #276: noticed during weekday rush.",
+        "rating": 3.0
+      }
+    ]
+  }
+]

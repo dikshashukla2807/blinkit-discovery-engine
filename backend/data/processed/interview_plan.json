@@ -1,0 +1,67 @@
+{
+  "top_hypotheses": [
+    "Users fail to buy new categories primarily because of habit/time compression, not because assortment is universally unknown.",
+    "Trust and information gaps disproportionately block baby, pet, and personal care trial versus snacks/beverages.",
+    "Recommendations currently optimize for repeat affinity and under-expose cross-category adjacency.",
+    "Economic thresholds (item price + delivery fee) make exploratory mini-baskets unattractive.",
+    "Willingness to experiment is concentrated in specific life-context segments (parents, pet owners, health-conscious) and is conditional.",
+    "The problem pattern 'Price sensitivity blocking exploration: care, personal care, personal' is a material driver of suppressed new-category purchase rate.",
+    "The problem pattern 'Assortment / availability gaps: beverages, snacks, beauty' is a material driver of suppressed new-category purchase rate.",
+    "The problem pattern 'Delivery & fulfillment friction: items, delivery, care' is a material driver of suppressed new-category purchase rate."
+  ],
+  "questions_requiring_validation": [
+    "Need order-history validation that stated habits match actual SKU concentration.",
+    "Primary research must sequence which barrier is first in the decision journey.",
+    "Unknown share of sessions that include non-search discovery of a new category.",
+    "How interruptible are habits during life events (new pet, new baby, moving homes)?",
+    "Which information artifacts are necessary vs nice-to-have by category?",
+    "Frequency ranking should be validated against support tickets and NPS verbatims.",
+    "Willingness inferred from language — confirm with recruitment screeners in interviews.",
+    "Need to separate unmet needs that block awareness vs those that block conversion.",
+    "What must be true for this segment to attempt a first purchase in a new category?",
+    "Is the barrier awareness, trust, economics, assortment, or habit — or a sequence of these?",
+    "How large is the addressable MAC subset facing this barrier weekly?"
+  ],
+  "suggested_interview_questions": [
+    "Walk me through your last Blinkit order — what did you open the app to accomplish?",
+    "When was the last time you bought something from a category you rarely buy on Blinkit? What triggered it?",
+    "Which categories do you consider 'for Blinkit' vs 'not for Blinkit'? Why?",
+    "What would you need to know before buying baby/pet/personal care for the first time here?",
+    "How do you usually find products you didn't plan to buy?",
+    "Tell me about a time you considered a new category but didn't complete the purchase.",
+    "How do price and delivery fee change your willingness to try something new in a small basket?",
+    "If recommendations showed items from a new category, what would make that helpful vs annoying?",
+    "How does your reorder/favorites list shape what you notice in the app?",
+    "Whose opinion (friends, reviews, brand site) matters before you try a sensitive category?"
+  ],
+  "possible_assumptions": [
+    "Public app reviews and Reddit posts are directionally representative of MAC exploration barriers.",
+    "Inferred segments from language approximate real behavioural segments.",
+    "Stated barriers in reviews map to actual checkout drop-offs (unvalidated).",
+    "Theme clusters correspond to distinct problem mechanisms rather than wording variants."
+  ],
+  "risks": [
+    "Secondary data over-indexes vocal complainers and under-represents silent satisfied habitual users.",
+    "Platform mix (Play/App/Reddit) may not match Blinkit's true geo/demographic mix.",
+    "Interview bias toward articulate urban users if recruitment is convenience-based.",
+    "Conflating Zepto/Instamart frustrations with Blinkit-specific issues in Reddit threads.",
+    "Jumping to solutions before sequencing barriers across the decision journey."
+  ],
+  "unknowns": [
+    "True % of MACs with zero new-category purchases month-over-month (needs internal analytics).",
+    "Category-level conversion funnels from impression → PDP → purchase for non-core categories.",
+    "Role of dark stores' assortment differences by micro-geography.",
+    "Whether life events create temporary windows of high exploration propensity.",
+    "Interaction between subscription/reorder features and exploration suppression."
+  ],
+  "target_segments": [
+    "Pet Owners",
+    "Frequent users",
+    "Working Professionals",
+    "Parents",
+    "Health-conscious users",
+    "Students",
+    "New users",
+    "Occasional shoppers"
+  ]
+}

@@ -1,0 +1,541 @@
+[
+  {
+    "question_id": "q1",
+    "question": "Why do users repeatedly buy from the same categories?",
+    "answer": "Users repeatedly buy from the same categories because shopping is mission- and habit-driven: reorder lists, mental checklists, and time pressure favor known grocery/snack paths. Cross-category browsing is rarely part of the job-to-be-done in-session.",
+    "supporting_reviews": [
+      {
+        "review_id": "seed-playstore-00000",
+        "source": "playstore",
+        "rating": 3.0,
+        "text": "I always order the same grocery essentials on Blinkit app. Never bother looking at other categories because I just want my regular list done fast. Context: Pune, often buying baby products. Observation #1: came up while reordering staples.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Parents",
+          "Pet Owners",
+          "Frequent users"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00001",
+        "source": "playstore",
+        "rating": 4.0,
+        "text": "My Blinkit app orders are basically milk, bread, eggs every week. I don't explore pet care or baby stuff even though they are on the app. Happens every weekend order. Context: Bangalore, often buying dairy. Observation #2: more obvious on weekend shops.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Parents",
+          "Pet Owners",
+          "Frequent users"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00002",
+        "source": "playstore",
+        "rating": 3.0,
+        "text": "I open Blinkit with a mental checklist of snacks and beverages. Once those are done I checkout. No time to browse new sections. On salary week I'm more open to try. Context: Noida, often buying personal care. Observation #3: realized after talking to friends.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Students"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00011",
+        "source": "playstore",
+        "rating": 3.0,
+        "text": "Personal care is hit or miss. Without shade/size guidance or return clarity I stick to grocery. Context: Mumbai, often buying beauty. Observation #12: seen across a few recent orders.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "General shoppers"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00033",
+        "source": "playstore",
+        "rating": 3.0,
+        "text": "Main hamesha same grocery order karta hoon. Naye categories dekhne ka time nahi milta. After 11pm this gets worse. Context: Mumbai, often buying home decor. Observation #34: more obvious on weekend shops.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Pet Owners"
+        ]
+      }
+    ],
+    "confidence": 0.84,
+    "related_themes": [
+      "Price sensitivity blocking exploration: care, personal care, personal",
+      "Assortment / availability gaps: beverages, snacks, beauty"
+    ],
+    "open_gaps": [
+      "Need order-history validation that stated habits match actual SKU concentration."
+    ]
+  },
+  {
+    "question_id": "q2",
+    "question": "What prevents users from exploring new categories?",
+    "answer": "Exploration is blocked by a stack of barriers: low category awareness, trust/information gaps for sensitive categories, price/fee economics on small baskets, weak search for unnamed needs, recommendation loops, and stock/fulfillment misses that teach avoidance.",
+    "supporting_reviews": [
+      {
+        "review_id": "seed-playstore-00001",
+        "source": "playstore",
+        "rating": 4.0,
+        "text": "My Blinkit app orders are basically milk, bread, eggs every week. I don't explore pet care or baby stuff even though they are on the app. Happens every weekend order. Context: Bangalore, often buying dairy. Observation #2: more obvious on weekend shops.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Parents",
+          "Pet Owners",
+          "Frequent users"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00002",
+        "source": "playstore",
+        "rating": 3.0,
+        "text": "I open Blinkit with a mental checklist of snacks and beverages. Once those are done I checkout. No time to browse new sections. On salary week I'm more open to try. Context: Noida, often buying personal care. Observation #3: realized after talking to friends.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Students"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00004",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "Hard to discover new categories on the app. Everything looks like grocery. I didn't know they had decent pet care until a friend told me. In Delhi NCR stock is inconsistent. Context: Chennai, often buying electronics accessories. Observation #5: more obvious on weekend shops.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Pet Owners",
+          "New users"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00005",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "Search only works if I already know the product name. If I want to explore baby products I don't know where to start. Happens every weekend order. Context: Chennai, often buying health. Observation #6: came up while reordering staples.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Parents",
+          "Health-conscious users",
+          "Frequent users"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00008",
+        "source": "playstore",
+        "rating": 3.0,
+        "text": "I only find new products when they are on the deal of the day. Otherwise discovery feels random. Context: Gurgaon, often buying electronics accessories. Observation #9: came up while reordering staples.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Frequent users"
+        ]
+      }
+    ],
+    "confidence": 0.86,
+    "related_themes": [
+      "Price sensitivity blocking exploration: care, personal care, personal",
+      "Assortment / availability gaps: beverages, snacks, beauty",
+      "Delivery & fulfillment friction: items, delivery, care",
+      "Product discovery friction: know, search, products"
+    ],
+    "open_gaps": [
+      "Primary research must sequence which barrier is first in the decision journey."
+    ]
+  },
+  {
+    "question_id": "q3",
+    "question": "How do users currently discover products?",
+    "answer": "Discovery today is mostly search for known items, occasional deal carousels, and peer word-of-mouth. Recommendations and homepage surfaces are mentioned but often described as reinforcing existing categories.",
+    "supporting_reviews": [
+      {
+        "review_id": "seed-playstore-00001",
+        "source": "playstore",
+        "rating": 4.0,
+        "text": "My Blinkit app orders are basically milk, bread, eggs every week. I don't explore pet care or baby stuff even though they are on the app. Happens every weekend order. Context: Bangalore, often buying dairy. Observation #2: more obvious on weekend shops.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Parents",
+          "Pet Owners",
+          "Frequent users"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00002",
+        "source": "playstore",
+        "rating": 3.0,
+        "text": "I open Blinkit with a mental checklist of snacks and beverages. Once those are done I checkout. No time to browse new sections. On salary week I'm more open to try. Context: Noida, often buying personal care. Observation #3: realized after talking to friends.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Students"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00004",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "Hard to discover new categories on the app. Everything looks like grocery. I didn't know they had decent pet care until a friend told me. In Delhi NCR stock is inconsistent. Context: Chennai, often buying electronics accessories. Observation #5: more obvious on weekend shops.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Pet Owners",
+          "New users"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00005",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "Search only works if I already know the product name. If I want to explore baby products I don't know where to start. Happens every weekend order. Context: Chennai, often buying health. Observation #6: came up while reordering staples.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Parents",
+          "Health-conscious users",
+          "Frequent users"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00006",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "Recommendations keep showing me the same snacks I already buy. Never suggests personal care or health items I might need. After 11pm this gets worse. Context: Gurgaon, often buying personal care. Observation #7: seen across a few recent orders.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Health-conscious users"
+        ]
+      }
+    ],
+    "confidence": 0.8,
+    "related_themes": [
+      "Product discovery friction: know, search, products"
+    ],
+    "open_gaps": [
+      "Unknown share of sessions that include non-search discovery of a new category."
+    ]
+  },
+  {
+    "question_id": "q4",
+    "question": "What role do shopping habits play?",
+    "answer": "Habits are a primary governor of category mix. Reorder and 'same list' language appears frequently; habits compress time-to-checkout and leave little residual attention for exploration.",
+    "supporting_reviews": [
+      {
+        "review_id": "seed-playstore-00000",
+        "source": "playstore",
+        "rating": 3.0,
+        "text": "I always order the same grocery essentials on Blinkit app. Never bother looking at other categories because I just want my regular list done fast. Context: Pune, often buying baby products. Observation #1: came up while reordering staples.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Parents",
+          "Pet Owners",
+          "Frequent users"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00001",
+        "source": "playstore",
+        "rating": 4.0,
+        "text": "My Blinkit app orders are basically milk, bread, eggs every week. I don't explore pet care or baby stuff even though they are on the app. Happens every weekend order. Context: Bangalore, often buying dairy. Observation #2: more obvious on weekend shops.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Parents",
+          "Pet Owners",
+          "Frequent users"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00002",
+        "source": "playstore",
+        "rating": 3.0,
+        "text": "I open Blinkit with a mental checklist of snacks and beverages. Once those are done I checkout. No time to browse new sections. On salary week I'm more open to try. Context: Noida, often buying personal care. Observation #3: realized after talking to friends.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Students"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00011",
+        "source": "playstore",
+        "rating": 3.0,
+        "text": "Personal care is hit or miss. Without shade/size guidance or return clarity I stick to grocery. Context: Mumbai, often buying beauty. Observation #12: seen across a few recent orders.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "General shoppers"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00033",
+        "source": "playstore",
+        "rating": 3.0,
+        "text": "Main hamesha same grocery order karta hoon. Naye categories dekhne ka time nahi milta. After 11pm this gets worse. Context: Mumbai, often buying home decor. Observation #34: more obvious on weekend shops.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Pet Owners"
+        ]
+      }
+    ],
+    "confidence": 0.87,
+    "related_themes": [
+      "Price sensitivity blocking exploration: care, personal care, personal",
+      "Assortment / availability gaps: beverages, snacks, beauty"
+    ],
+    "open_gaps": [
+      "How interruptible are habits during life events (new pet, new baby, moving homes)?"
+    ]
+  },
+  {
+    "question_id": "q5",
+    "question": "What information do users need before trying a new category?",
+    "answer": "Before trying a new category, users ask for authenticity/brand confidence, expiry/cold-chain cues, ingredients or shade/size guidance, return clarity, and proof that assortment is reliable in their area.",
+    "supporting_reviews": [
+      {
+        "review_id": "seed-playstore-00010",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "For pet food I need brand info, ingredients and reviews before switching from Petshop. the app listings feel thin. On salary week I'm more open to try. Context: Gurgaon, often buying dairy. Observation #11: more obvious on weekend shops.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Students",
+          "Pet Owners"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00011",
+        "source": "playstore",
+        "rating": 3.0,
+        "text": "Personal care is hit or miss. Without shade/size guidance or return clarity I stick to grocery. Context: Mumbai, often buying beauty. Observation #12: seen across a few recent orders.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "General shoppers"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00034",
+        "source": "playstore",
+        "rating": 3.0,
+        "text": "Pet care section mein brands kam hain. Trust nahi hota order karne ka. Especially on weekdays. Context: Pune, often buying household. Observation #35: clear when comparing with offline stores.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Working Professionals",
+          "Families",
+          "Pet Owners"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00050",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "Won't try baby products on Blinkit until I know about authenticity and expiry. Grocery is fine, baby care needs more trust signals. After 11pm this gets worse. Context: Hyderabad, often buying pet care. Observation #51: seen across a few recent orders.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Parents",
+          "Pet Owners"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00051",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "For pet food I need brand info, ingredients and reviews before switching from Petshop. the app listings feel thin. This has been true for months. Context: Mumbai, often buying home decor. Observation #52: clear when comparing with offline stores.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Pet Owners"
+        ]
+      }
+    ],
+    "confidence": 0.83,
+    "related_themes": [
+      "Price sensitivity blocking exploration: care, personal care, personal",
+      "Assortment / availability gaps: beverages, snacks, beauty"
+    ],
+    "open_gaps": [
+      "Which information artifacts are necessary vs nice-to-have by category?"
+    ]
+  },
+  {
+    "question_id": "q6",
+    "question": "Which frustrations emerge repeatedly?",
+    "answer": "Repeated frustrations include out-of-stock in non-core categories, price perception gaps, thin trust signals, recommendation irrelevance, search dead-ends, and fulfillment substitutions/cancellations.",
+    "supporting_reviews": [
+      {
+        "review_id": "seed-playstore-00004",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "Hard to discover new categories on the app. Everything looks like grocery. I didn't know they had decent pet care until a friend told me. In Delhi NCR stock is inconsistent. Context: Chennai, often buying electronics accessories. Observation #5: more obvious on weekend shops.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Pet Owners",
+          "New users"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00005",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "Search only works if I already know the product name. If I want to explore baby products I don't know where to start. Happens every weekend order. Context: Chennai, often buying health. Observation #6: came up while reordering staples.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Parents",
+          "Health-conscious users",
+          "Frequent users"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00006",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "Recommendations keep showing me the same snacks I already buy. Never suggests personal care or health items I might need. After 11pm this gets worse. Context: Gurgaon, often buying personal care. Observation #7: seen across a few recent orders.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Health-conscious users"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00007",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "Homepage is cluttered. Too many banners. I can't tell which categories are worth trying beyond my usual aisle. Especially on weekdays. Context: Noida, often buying household. Observation #8: realized after talking to friends.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Working Professionals",
+          "Families",
+          "Pet Owners"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00010",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "For pet food I need brand info, ingredients and reviews before switching from Petshop. the app listings feel thin. On salary week I'm more open to try. Context: Gurgaon, often buying dairy. Observation #11: more obvious on weekend shops.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Students",
+          "Pet Owners"
+        ]
+      }
+    ],
+    "confidence": 0.85,
+    "related_themes": [
+      "Price sensitivity blocking exploration: care, personal care, personal",
+      "Assortment / availability gaps: beverages, snacks, beauty",
+      "Delivery & fulfillment friction: items, delivery, care",
+      "Product discovery friction: know, search, products",
+      "Delivery & fulfillment friction: delivery, category, grocery"
+    ],
+    "open_gaps": [
+      "Frequency ranking should be validated against support tickets and NPS verbatims."
+    ]
+  },
+  {
+    "question_id": "q7",
+    "question": "Which user segments are most willing to experiment?",
+    "answer": "Segments with higher stated willingness to experiment: Pet Owners, Frequent users, Working Professionals, Parents, Health-conscious users, Students, New users, Occasional shoppers. Willingness is usually conditional on discounts, clear authenticity, or life-context needs (pets/parents).",
+    "supporting_reviews": [
+      {
+        "review_id": "seed-playstore-00000",
+        "source": "playstore",
+        "text": "I always order the same grocery essentials on Blinkit app. Never bother looking at other categories because I just want my regular list done fast. Context: Pune, often buying baby products. Observation #1: came up while reordering staples.",
+        "rating": 3.0
+      },
+      {
+        "review_id": "seed-playstore-00001",
+        "source": "playstore",
+        "text": "My Blinkit app orders are basically milk, bread, eggs every week. I don't explore pet care or baby stuff even though they are on the app. Happens every weekend order. Context: Bangalore, often buying dairy. Observation #2: more obvious on weekend shops.",
+        "rating": 4.0
+      },
+      {
+        "review_id": "seed-playstore-00004",
+        "source": "playstore",
+        "text": "Hard to discover new categories on the app. Everything looks like grocery. I didn't know they had decent pet care until a friend told me. In Delhi NCR stock is inconsistent. Context: Chennai, often buying electronics accessories. Observation #5: more obvious on weekend shops.",
+        "rating": 2.0
+      },
+      {
+        "review_id": "seed-playstore-00007",
+        "source": "playstore",
+        "text": "Homepage is cluttered. Too many banners. I can't tell which categories are worth trying beyond my usual aisle. Especially on weekdays. Context: Noida, often buying household. Observation #8: realized after talking to friends.",
+        "rating": 2.0
+      },
+      {
+        "review_id": "seed-playstore-00000",
+        "source": "playstore",
+        "text": "I always order the same grocery essentials on Blinkit app. Never bother looking at other categories because I just want my regular list done fast. Context: Pune, often buying baby products. Observation #1: came up while reordering staples.",
+        "rating": 3.0
+      }
+    ],
+    "confidence": 0.77,
+    "related_themes": [
+      "Price sensitivity blocking exploration: care, personal care, personal",
+      "Assortment / availability gaps: beverages, snacks, beauty",
+      "Delivery & fulfillment friction: items, delivery, care"
+    ],
+    "open_gaps": [
+      "Willingness inferred from language — confirm with recruitment screeners in interviews."
+    ]
+  },
+  {
+    "question_id": "q8",
+    "question": "What unmet needs consistently appear?",
+    "answer": "Unmet needs that recur: help evaluating unfamiliar categories without prior product names; confidence to trial sensitive categories; economically sensible first baskets; and awareness that Blinkit is a credible source beyond grocery/snacks.",
+    "supporting_reviews": [
+      {
+        "review_id": "seed-playstore-00001",
+        "source": "playstore",
+        "rating": 4.0,
+        "text": "My Blinkit app orders are basically milk, bread, eggs every week. I don't explore pet care or baby stuff even though they are on the app. Happens every weekend order. Context: Bangalore, often buying dairy. Observation #2: more obvious on weekend shops.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Parents",
+          "Pet Owners",
+          "Frequent users"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00002",
+        "source": "playstore",
+        "rating": 3.0,
+        "text": "I open Blinkit with a mental checklist of snacks and beverages. Once those are done I checkout. No time to browse new sections. On salary week I'm more open to try. Context: Noida, often buying personal care. Observation #3: realized after talking to friends.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Students"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00004",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "Hard to discover new categories on the app. Everything looks like grocery. I didn't know they had decent pet care until a friend told me. In Delhi NCR stock is inconsistent. Context: Chennai, often buying electronics accessories. Observation #5: more obvious on weekend shops.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Pet Owners",
+          "New users"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00006",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "Recommendations keep showing me the same snacks I already buy. Never suggests personal care or health items I might need. After 11pm this gets worse. Context: Gurgaon, often buying personal care. Observation #7: seen across a few recent orders.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Health-conscious users"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00010",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "For pet food I need brand info, ingredients and reviews before switching from Petshop. the app listings feel thin. On salary week I'm more open to try. Context: Gurgaon, often buying dairy. Observation #11: more obvious on weekend shops.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Students",
+          "Pet Owners"
+        ]
+      }
+    ],
+    "confidence": 0.82,
+    "related_themes": [
+      "Price sensitivity blocking exploration: care, personal care, personal",
+      "Assortment / availability gaps: beverages, snacks, beauty",
+      "Delivery & fulfillment friction: items, delivery, care",
+      "Product discovery friction: know, search, products"
+    ],
+    "open_gaps": [
+      "Need to separate unmet needs that block awareness vs those that block conversion."
+    ]
+  }
+]

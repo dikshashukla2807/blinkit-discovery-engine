@@ -1,0 +1,2 @@
+# Vercel / root install mirror
+-r backend/requirements.txt

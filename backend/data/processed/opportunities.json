@@ -1,0 +1,824 @@
+[
+  {
+    "opportunity_id": "opp_00_theme_09",
+    "opportunity_statement": "Opportunity to address economic thresholds that make small exploratory baskets unattractive relative to core grocery baskets.",
+    "why_it_exists": "Price/fee comparisons cause users to drop non-grocery items and remain in known categories.",
+    "evidence": [
+      {
+        "review_id": "seed-playstore-00111",
+        "source": "playstore",
+        "rating": 3.0,
+        "text": "Occasional user. When I open Blinkit I don't know what is new in categories. Feels same every time. Friends on Reddit said the same. Context: Noida, often buying personal care. Observation #112: seen across a few recent orders.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Pet Owners",
+          "Occasional shoppers"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00152",
+        "source": "playstore",
+        "rating": 3.0,
+        "text": "Occasional user. When I open Blinkit app I don't know what is new in categories. Feels same every time. On salary week I'm more open to try. Context: Pune, often buying health. Observation #153: more obvious on weekend shops.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Students",
+          "Pet Owners",
+          "Occasional shoppers",
+          "Health-conscious users"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00234",
+        "source": "playstore",
+        "rating": 3.0,
+        "text": "Occasional user. When I open Blinkit I don't know what is new in categories. Feels same every time. My flatmates feel the same. Context: Pune, often buying snacks. Observation #235: noticed during weekday rush.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Working Professionals",
+          "Families",
+          "Pet Owners",
+          "Occasional shoppers"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00275",
+        "source": "playstore",
+        "rating": 3.0,
+        "text": "Occasional user. When I open the app I don't know what is new in categories. Feels same every time. After 11pm this gets worse. Context: Gurgaon, often buying pet care. Observation #276: noticed during weekday rush.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Working Professionals",
+          "Pet Owners",
+          "Occasional shoppers"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00316",
+        "source": "playstore",
+        "rating": 3.0,
+        "text": "Occasional user. When I open the app I don't know what is new in categories. Feels same every time. In Delhi NCR stock is inconsistent. Context: Hyderabad, often buying baby products. Observation #317: realized after talking to friends.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Parents",
+          "Pet Owners",
+          "Occasional shoppers"
+        ]
+      }
+    ],
+    "affected_user_segment": [
+      "Pet Owners",
+      "Budget-conscious users",
+      "Students",
+      "Frequent users"
+    ],
+    "business_metric_affected": "% of Monthly Active Customers who purchase from at least one NEW category / month",
+    "estimated_impact": "High — adjacent demand likely among Pet Owners, Frequent users",
+    "confidence_score": 0.95,
+    "research_questions": [
+      "What must be true for this segment to attempt a first purchase in a new category?",
+      "Is the barrier awareness, trust, economics, assortment, or habit — or a sequence of these?",
+      "How large is the addressable MAC subset facing this barrier weekly?"
+    ],
+    "root_cause": "Perceived value of new-category SKUs fails users' comparison benchmarks.",
+    "business_value": "Improving understanding here is prerequisite to raising new-category purchase rate among monthly active customers."
+  },
+  {
+    "opportunity_id": "opp_01_theme_03",
+    "opportunity_statement": "Opportunity to investigate the unmet need underneath 'Assortment / availability gaps: beverages, snacks, beauty' as a driver of limited new-category purchasing.",
+    "why_it_exists": "Theme appears in 308 reviews with severity 0.759 and is linked to suppressed exploration signals.",
+    "evidence": [
+      {
+        "review_id": "seed-playstore-00035",
+        "source": "playstore",
+        "rating": 1.0,
+        "text": "App keeps crashing during checkout when I try to add items from a second category. Frustrating. This has been true for months. Context: Noida, often buying personal care. Observation #36: noticed during weekday rush.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Working Professionals",
+          "Pet Owners"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00117",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "App keeps crashing during checkout when I try to add items from a second category. Frustrating. This has been true for months. Context: Noida, often buying home decor. Observation #118: more obvious on weekend shops.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Pet Owners"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00281",
+        "source": "playstore",
+        "rating": 1.0,
+        "text": "App keeps crashing during checkout when I try to add items from a second category. Frustrating. Happens every weekend order. Context: Hyderabad, often buying pet care. Observation #282: noticed during weekday rush.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Working Professionals",
+          "Pet Owners",
+          "Frequent users"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00342",
+        "source": "playstore",
+        "rating": 1.0,
+        "text": "Surge pricing and high MRPs on beauty make me stick to snacks and beverages only. This has been true for months. Context: Noida, often buying home decor. Observation #343: more obvious on weekend shops.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Budget-conscious users"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00404",
+        "source": "playstore",
+        "rating": 1.0,
+        "text": "App keeps crashing during checkout when I try to add items from a second category. Frustrating. Friends on Reddit said the same. Context: Noida, often buying beauty. Observation #405: came up while reordering staples.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Pet Owners",
+          "Frequent users"
+        ]
+      }
+    ],
+    "affected_user_segment": [
+      "Pet Owners",
+      "Budget-conscious users",
+      "Parents",
+      "Working Professionals"
+    ],
+    "business_metric_affected": "% of Monthly Active Customers who purchase from at least one NEW category / month",
+    "estimated_impact": "High — adjacent demand likely among Pet Owners, Frequent users",
+    "confidence_score": 0.95,
+    "research_questions": [
+      "What must be true for this segment to attempt a first purchase in a new category?",
+      "Is the barrier awareness, trust, economics, assortment, or habit — or a sequence of these?",
+      "How large is the addressable MAC subset facing this barrier weekly?"
+    ],
+    "root_cause": "Users default to habitual reorder paths",
+    "business_value": "Improving understanding here is prerequisite to raising new-category purchase rate among monthly active customers."
+  },
+  {
+    "opportunity_id": "opp_02_theme_02",
+    "opportunity_statement": "Opportunity to understand how fulfillment reliability in non-core categories shapes future exploration willingness.",
+    "why_it_exists": "Failed or unavailable new-category attempts push users back to grocery-only behaviour.",
+    "evidence": [
+      {
+        "review_id": "seed-playstore-00569",
+        "source": "playstore",
+        "rating": 1.0,
+        "text": "Customer support couldn't explain why beauty items were cancelled after grocery was delivered. This has been true for months. Context: Bangalore, often buying personal care. Observation #570: seen across a few recent orders.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "General shoppers"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-01658",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "Late night delivery is great for chips but personal care items keep getting substituted without asking. This has been true for months. Context: Delhi, often buying dairy. Observation #1659: came up while reordering staples.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Students",
+          "Frequent users"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-01922",
+        "source": "playstore",
+        "rating": 1.0,
+        "text": "Customer support couldn't explain why beauty items were cancelled after grocery was delivered. This has been true for months. Context: Pune, often buying household. Observation #1923: realized after talking to friends.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Families"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-02537",
+        "source": "playstore",
+        "rating": 1.0,
+        "text": "Customer support couldn't explain why beauty items were cancelled after grocery was delivered. This has been true for months. Context: Pune, often buying grocery. Observation #2538: noticed during weekday rush.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Working Professionals"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-03339",
+        "source": "playstore",
+        "rating": 1.0,
+        "text": "Late night delivery is great for chips but personal care items keep getting substituted without asking. This has been true for months. Context: Pune, often buying health. Observation #3340: realized after talking to friends.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Students",
+          "Health-conscious users"
+        ]
+      }
+    ],
+    "affected_user_segment": [
+      "Working Professionals",
+      "Students",
+      "Frequent users",
+      "Families"
+    ],
+    "business_metric_affected": "% of Monthly Active Customers who purchase from at least one NEW category / month",
+    "estimated_impact": "High — adjacent demand likely among Pet Owners, Frequent users",
+    "confidence_score": 0.95,
+    "research_questions": [
+      "What must be true for this segment to attempt a first purchase in a new category?",
+      "Is the barrier awareness, trust, economics, assortment, or habit — or a sequence of these?",
+      "How large is the addressable MAC subset facing this barrier weekly?"
+    ],
+    "root_cause": "Negative first experiences in adjacent categories teach avoidance.",
+    "business_value": "Improving understanding here is prerequisite to raising new-category purchase rate among monthly active customers."
+  },
+  {
+    "opportunity_id": "opp_03_theme_08",
+    "opportunity_statement": "Opportunity to support users who cannot name products yet but want to evaluate a new category.",
+    "why_it_exists": "Search currently appears to reward known-item intent over category learning intent.",
+    "evidence": [
+      {
+        "review_id": "seed-playstore-00027",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "Health conscious — I want protein and supplements discovery but search keeps pushing chocolates. Friends on Reddit said the same. Context: Hyderabad, often buying electronics accessories. Observation #28: seen across a few recent orders.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Health-conscious users"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00109",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "Health conscious — I want protein and supplements discovery but search keeps pushing chocolates. Context: Pune, often buying snacks. Observation #110: seen across a few recent orders.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Health-conscious users"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00150",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "Health conscious — I want protein and supplements discovery but search keeps pushing chocolates. After 11pm this gets worse. Context: Bangalore, often buying beverages. Observation #151: clear when comparing with offline stores.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Health-conscious users"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00232",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "Health conscious — I want protein and supplements discovery but search keeps pushing chocolates. In Bangalore this is very common. Context: Mumbai, often buying beauty. Observation #233: realized after talking to friends.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Health-conscious users"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00273",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "Health conscious — I want protein and supplements discovery but search keeps pushing chocolates. This has been true for months. Context: Noida, often buying household. Observation #274: seen across a few recent orders.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Families",
+          "Health-conscious users"
+        ]
+      }
+    ],
+    "affected_user_segment": [
+      "Parents",
+      "Health-conscious users",
+      "Frequent users",
+      "Working Professionals"
+    ],
+    "business_metric_affected": "% of Monthly Active Customers who purchase from at least one NEW category / month",
+    "estimated_impact": "Medium — adjacent demand likely among Pet Owners, Frequent users",
+    "confidence_score": 0.95,
+    "research_questions": [
+      "What must be true for this segment to attempt a first purchase in a new category?",
+      "Is the barrier awareness, trust, economics, assortment, or habit — or a sequence of these?",
+      "How large is the addressable MAC subset facing this barrier weekly?"
+    ],
+    "root_cause": "Discovery depends on prior product knowledge that new-category shoppers lack.",
+    "business_value": "Improving understanding here is prerequisite to raising new-category purchase rate among monthly active customers."
+  },
+  {
+    "opportunity_id": "opp_04_theme_10",
+    "opportunity_statement": "Opportunity to understand how fulfillment reliability in non-core categories shapes future exploration willingness.",
+    "why_it_exists": "Failed or unavailable new-category attempts push users back to grocery-only behaviour.",
+    "evidence": [
+      {
+        "review_id": "seed-playstore-00017",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "Pet litter always unavailable in my slot. Delivery is fast for groceries but category depth is weak. Friends on Reddit said the same. Context: Delhi, often buying household. Observation #18: more obvious on weekend shops.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Families",
+          "Pet Owners"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00140",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "Pet litter always unavailable in my slot. Delivery is fast for groceries but category depth is weak. Context: Chennai, often buying dairy. Observation #141: clear when comparing with offline stores.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Pet Owners"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00181",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "Pet litter always unavailable in my slot. Delivery is fast for groceries but category depth is weak. This has been true for months. Context: Delhi, often buying grocery. Observation #182: more obvious on weekend shops.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Pet Owners"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00222",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "Pet litter always unavailable in my slot. Delivery is fast for groceries but category depth is weak. Context: Bangalore, often buying home decor. Observation #223: seen across a few recent orders.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Pet Owners"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00468",
+        "source": "playstore",
+        "rating": 1.0,
+        "text": "Pet litter always unavailable in my slot. Delivery is fast for groceries but category depth is weak. Compared to Zepto/Instamart experience too. Context: Chennai, often buying dairy. Observation #469: clear when comparing with offline stores.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Pet Owners",
+          "Budget-conscious users"
+        ]
+      }
+    ],
+    "affected_user_segment": [
+      "Pet Owners",
+      "Budget-conscious users",
+      "Heavy shoppers",
+      "Working Professionals"
+    ],
+    "business_metric_affected": "% of Monthly Active Customers who purchase from at least one NEW category / month",
+    "estimated_impact": "High — adjacent demand likely among Pet Owners, Frequent users",
+    "confidence_score": 0.95,
+    "research_questions": [
+      "What must be true for this segment to attempt a first purchase in a new category?",
+      "Is the barrier awareness, trust, economics, assortment, or habit — or a sequence of these?",
+      "How large is the addressable MAC subset facing this barrier weekly?"
+    ],
+    "root_cause": "Negative first experiences in adjacent categories teach avoidance.",
+    "business_value": "Improving understanding here is prerequisite to raising new-category purchase rate among monthly active customers."
+  },
+  {
+    "opportunity_id": "opp_05_theme_05",
+    "opportunity_statement": "Opportunity to investigate cognitive load as a hidden tax on category exploration.",
+    "why_it_exists": "Users report decision fatigue within core aisles leaving no capacity to open new ones.",
+    "evidence": [
+      {
+        "review_id": "seed-playstore-00051",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "For pet food I need brand info, ingredients and reviews before switching from Petshop. the app listings feel thin. This has been true for months. Context: Mumbai, often buying home decor. Observation #52: clear when comparing with offline stores.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Pet Owners"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00171",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "Homepage is cluttered. Too many banners. I can't tell which categories are worth trying beyond my usual aisle. This has been true for months. Context: Gurgaon, often buying electronics accessories. Observation #172: noticed during weekday rush.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Working Professionals",
+          "Pet Owners"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00704",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "Homepage is cluttered. Too many banners. I can't tell which categories are worth trying beyond my usual aisle. This has been true for months. Context: Bangalore, often buying beverages. Observation #705: clear when comparing with offline stores.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Pet Owners"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-01619",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "Too many similar snack SKUs. Decision fatigue is real. No energy left to open a new category tab. This has been true for months. Context: Noida, often buying dairy. Observation #1620: noticed during weekday rush.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Working Professionals",
+          "Pet Owners"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-02060",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "For pet food I need brand info, ingredients and reviews before switching from Petshop. Blinkit listings feel thin. This has been true for months. Context: Gurgaon, often buying snacks. Observation #2061: noticed during weekday rush.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Working Professionals",
+          "Pet Owners"
+        ]
+      }
+    ],
+    "affected_user_segment": [
+      "Pet Owners",
+      "Working Professionals",
+      "Frequent users",
+      "Families"
+    ],
+    "business_metric_affected": "% of Monthly Active Customers who purchase from at least one NEW category / month",
+    "estimated_impact": "Medium — adjacent demand likely among Pet Owners, Frequent users",
+    "confidence_score": 0.95,
+    "research_questions": [
+      "What must be true for this segment to attempt a first purchase in a new category?",
+      "Is the barrier awareness, trust, economics, assortment, or habit — or a sequence of these?",
+      "How large is the addressable MAC subset facing this barrier weekly?"
+    ],
+    "root_cause": "Attention is exhausted before cross-category consideration begins.",
+    "business_value": "Improving understanding here is prerequisite to raising new-category purchase rate among monthly active customers."
+  },
+  {
+    "opportunity_id": "opp_06_theme_12",
+    "opportunity_statement": "Opportunity to reduce uncertainty that blocks first-time purchases in sensitive categories (baby, pet, personal care).",
+    "why_it_exists": "Users explicitly withhold trial until authenticity, expiry, brand, or guidance signals feel sufficient.",
+    "evidence": [
+      {
+        "review_id": "seed-playstore-01346",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "Pet care section mein brands kam hain. Trust nahi hota order karne ka. This has been true for months. Context: Hyderabad, often buying dairy. Observation #1347: more obvious on weekend shops.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Pet Owners"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-01690",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "Won't try baby products on Blinkit until I know about authenticity and expiry. Grocery is fine, baby care needs more trust signals. This has been true for months. Context: Gurgaon, often buying personal care. Observation #1691: seen across a few recent orders.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Parents"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-01813",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "Won't try baby products on Blinkit until I know about authenticity and expiry. Grocery is fine, baby care needs more trust signals. This has been true for months. Context: Gurgaon, often buying household. Observation #1814: seen across a few recent orders.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Families",
+          "Parents"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-03150",
+        "source": "playstore",
+        "rating": 1.0,
+        "text": "Pet care section mein brands kam hain. Trust nahi hota order karne ka. This has been true for months. Context: Noida, often buying household. Observation #3151: noticed during weekday rush.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Working Professionals",
+          "Families",
+          "Pet Owners"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-03289",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "Won't try baby products on Blinkit until I know about authenticity and expiry. Grocery is fine, baby care needs more trust signals. This has been true for months. Context: Noida, often buying personal care. Observation #3290: more obvious on weekend shops.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Parents"
+        ]
+      }
+    ],
+    "affected_user_segment": [
+      "Parents",
+      "Pet Owners",
+      "New users",
+      "Working Professionals"
+    ],
+    "business_metric_affected": "% of Monthly Active Customers who purchase from at least one NEW category / month",
+    "estimated_impact": "Low-Medium — adjacent demand likely among Pet Owners, Frequent users",
+    "confidence_score": 0.95,
+    "research_questions": [
+      "What must be true for this segment to attempt a first purchase in a new category?",
+      "Is the barrier awareness, trust, economics, assortment, or habit — or a sequence of these?",
+      "How large is the addressable MAC subset facing this barrier weekly?"
+    ],
+    "root_cause": "Information asymmetry vs grocery categories raises perceived risk of trial.",
+    "business_value": "Improving understanding here is prerequisite to raising new-category purchase rate among monthly active customers."
+  },
+  {
+    "opportunity_id": "opp_07_theme_04",
+    "opportunity_statement": "Opportunity to examine whether recommendation systems systematically under-surface cross-category adjacency.",
+    "why_it_exists": "Users report recommendations reinforcing already-purchased categories (e.g., snacks).",
+    "evidence": [
+      {
+        "review_id": "seed-playstore-00129",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "Recommendations keep showing me the same snacks I already buy. Never suggests personal care or health items I might need. This has been true for months. Context: Noida, often buying dairy. Observation #130: noticed during weekday rush.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Working Professionals",
+          "Health-conscious users"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-00596",
+        "source": "playstore",
+        "rating": 3.0,
+        "text": "I impulse buy snacks from the carousel but never impulse explore pet care. Those cards don't show up. This has been true for months. Context: Delhi, often buying grocery. Observation #597: seen across a few recent orders.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Pet Owners"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-02236",
+        "source": "playstore",
+        "rating": 3.0,
+        "text": "I impulse buy snacks from the carousel but never impulse explore pet care. Those cards don't show up. This has been true for months. Context: Noida, often buying snacks. Observation #2237: noticed during weekday rush.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Working Professionals",
+          "Pet Owners"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-02630",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "Recommendations keep showing me the same snacks I already buy. Never suggests personal care or health items I might need. This has been true for months. Context: Noida, often buying home decor. Observation #2631: clear when comparing with offline stores.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Health-conscious users"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-03368",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "Recommendations keep showing me the same snacks I already buy. Never suggests personal care or health items I might need. This has been true for months. Context: Pune, often buying electronics accessories. Observation #3369: came up while reordering staples.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Health-conscious users",
+          "Frequent users"
+        ]
+      }
+    ],
+    "affected_user_segment": [
+      "Health-conscious users",
+      "Pet Owners",
+      "Frequent users",
+      "Working Professionals"
+    ],
+    "business_metric_affected": "% of Monthly Active Customers who purchase from at least one NEW category / month",
+    "estimated_impact": "High — adjacent demand likely among Pet Owners, Frequent users",
+    "confidence_score": 0.95,
+    "research_questions": [
+      "What must be true for this segment to attempt a first purchase in a new category?",
+      "Is the barrier awareness, trust, economics, assortment, or habit — or a sequence of these?",
+      "How large is the addressable MAC subset facing this barrier weekly?"
+    ],
+    "root_cause": "Affinity loops optimize for repeat likelihood over category expansion.",
+    "business_value": "Improving understanding here is prerequisite to raising new-category purchase rate among monthly active customers."
+  },
+  {
+    "opportunity_id": "opp_08_theme_13",
+    "opportunity_statement": "Opportunity to close category awareness gaps — users do not know Blinkit is a credible option beyond grocery/snacks.",
+    "why_it_exists": "Multiple reviews cite learning about pet/baby/personal care only via friends or chance.",
+    "evidence": [
+      {
+        "review_id": "seed-playstore-00865",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "Hard to discover new categories on Blinkit. Everything looks like grocery. I didn't know they had decent pet care until a friend told me. This has been true for months. Context: Bangalore, often buying snacks. Observation #866: clear when comparing with offline stores.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Pet Owners",
+          "New users"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-01644",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "Hard to discover new categories on Blinkit. Everything looks like grocery. I didn't know they had decent pet care until a friend told me. This has been true for months. Context: Hyderabad, often buying electronics accessories. Observation #1645: seen across a few recent orders.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Pet Owners",
+          "New users"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-02915",
+        "source": "playstore",
+        "rating": 3.0,
+        "text": "Hard to discover new categories on Blinkit. Everything looks like grocery. I didn't know they had decent pet care until a friend told me. This has been true for months. Context: Gurgaon, often buying beauty. Observation #2916: more obvious on weekend shops.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Pet Owners",
+          "New users"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-02956",
+        "source": "playstore",
+        "rating": 1.0,
+        "text": "Hard to discover new categories on Blinkit. Everything looks like grocery. I didn't know they had decent pet care until a friend told me. This has been true for months. Context: Bangalore, often buying health. Observation #2957: clear when comparing with offline stores.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Pet Owners",
+          "Health-conscious users",
+          "New users"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-03202",
+        "source": "playstore",
+        "rating": 2.0,
+        "text": "Hard to discover new categories on Blinkit. Everything looks like grocery. I didn't know they had decent pet care until a friend told me. This has been true for months. Context: Mumbai, often buying household. Observation #3203: more obvious on weekend shops.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Families",
+          "Pet Owners",
+          "New users"
+        ]
+      }
+    ],
+    "affected_user_segment": [
+      "Pet Owners",
+      "New users",
+      "Heavy shoppers",
+      "Frequent users"
+    ],
+    "business_metric_affected": "% of Monthly Active Customers who purchase from at least one NEW category / month",
+    "estimated_impact": "Low-Medium — adjacent demand likely among Pet Owners, Frequent users",
+    "confidence_score": 0.95,
+    "research_questions": [
+      "What must be true for this segment to attempt a first purchase in a new category?",
+      "Is the barrier awareness, trust, economics, assortment, or habit — or a sequence of these?",
+      "How large is the addressable MAC subset facing this barrier weekly?"
+    ],
+    "root_cause": "Mental model of Blinkit remains 'grocery/quick snacks' for a large cohort.",
+    "business_value": "Improving understanding here is prerequisite to raising new-category purchase rate among monthly active customers."
+  },
+  {
+    "opportunity_id": "opp_09_theme_06",
+    "opportunity_statement": "Opportunity to reduce uncertainty that blocks first-time purchases in sensitive categories (baby, pet, personal care).",
+    "why_it_exists": "Users explicitly withhold trial until authenticity, expiry, brand, or guidance signals feel sufficient.",
+    "evidence": [
+      {
+        "review_id": "seed-playstore-03004",
+        "source": "playstore",
+        "rating": 3.0,
+        "text": "Personal care is hit or miss. Without shade/size guidance or return clarity I stick to grocery. This has been true for months. Context: Chennai, often buying health. Observation #3005: seen across a few recent orders.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "Health-conscious users"
+        ]
+      },
+      {
+        "review_id": "seed-playstore-04070",
+        "source": "playstore",
+        "rating": 3.0,
+        "text": "Personal care is hit or miss. Without shade/size guidance or return clarity I stick to grocery. This has been true for months. Context: Pune, often buying beauty. Observation #4071: realized after talking to friends.",
+        "url": "https://play.google.com/store/apps/details?id=com.grofers.customerapp",
+        "segments": [
+          "General shoppers"
+        ]
+      },
+      {
+        "review_id": "seed-appstore-02020",
+        "source": "appstore",
+        "rating": 3.0,
+        "text": "Personal care is hit or miss. Without shade/size guidance or return clarity I stick to grocery. This has been true for months. Context: Bangalore, often buying electronics accessories. Observation #2021: realized after talking to friends.",
+        "url": "https://apps.apple.com/in/app/id1436965925",
+        "segments": [
+          "General shoppers"
+        ]
+      },
+      {
+        "review_id": "seed-reddit-00954",
+        "source": "reddit",
+        "rating": null,
+        "text": "Personal care is hit or miss. Without shade/size guidance or return clarity I stick to grocery. This has been true for months. Context: Bangalore, often buying pet care. Observation #955: realized after talking to friends.",
+        "url": "https://reddit.com/r/india/comments/seed954",
+        "segments": [
+          "Pet Owners"
+        ]
+      },
+      {
+        "review_id": "seed-reddit-03947",
+        "source": "reddit",
+        "rating": null,
+        "text": "Personal care is hit or miss. Without shade/size guidance or return clarity I stick to grocery. This has been true for months. Context: Noida, often buying pet care. Observation #3948: clear when comparing with offline stores.",
+        "url": "https://reddit.com/r/india/comments/seed3947",
+        "segments": [
+          "Pet Owners"
+        ]
+      }
+    ],
+    "affected_user_segment": [
+      "General shoppers",
+      "Working Professionals",
+      "Frequent users",
+      "Families"
+    ],
+    "business_metric_affected": "% of Monthly Active Customers who purchase from at least one NEW category / month",
+    "estimated_impact": "Low-Medium — adjacent demand likely among Pet Owners, Frequent users",
+    "confidence_score": 0.95,
+    "research_questions": [
+      "What must be true for this segment to attempt a first purchase in a new category?",
+      "Is the barrier awareness, trust, economics, assortment, or habit — or a sequence of these?",
+      "How large is the addressable MAC subset facing this barrier weekly?"
+    ],
+    "root_cause": "Information asymmetry vs grocery categories raises perceived risk of trial.",
+    "business_value": "Improving understanding here is prerequisite to raising new-category purchase rate among monthly active customers."
+  },
+  {
+    "opportunity_id": "opp_cross_willing_segments",
+    "opportunity_statement": "Opportunity to prioritize research on segments already showing conditional willingness to experiment (Pet Owners, Frequent users, Working Professionals, Parents).",
+    "why_it_exists": "Segment inference shows uneven willingness — some cohorts state conditions under which they would try new categories.",
+    "evidence": [
+      {
+        "review_id": "seed-playstore-00000",
+        "source": "playstore",
+        "text": "I always order the same grocery essentials on Blinkit app. Never bother looking at other categories because I just want my regular list done fast. Context: Pune, often buying baby products. Observation #1: came up while reordering staples.",
+        "rating": 3.0
+      },
+      {
+        "review_id": "seed-playstore-00000",
+        "source": "playstore",
+        "text": "I always order the same grocery essentials on Blinkit app. Never bother looking at other categories because I just want my regular list done fast. Context: Pune, often buying baby products. Observation #1: came up while reordering staples.",
+        "rating": 3.0
+      },
+      {
+        "review_id": "seed-playstore-00007",
+        "source": "playstore",
+        "text": "Homepage is cluttered. Too many banners. I can't tell which categories are worth trying beyond my usual aisle. Especially on weekdays. Context: Noida, often buying household. Observation #8: realized after talking to friends.",
+        "rating": 2.0
+      },
+      {
+        "review_id": "seed-playstore-00000",
+        "source": "playstore",
+        "text": "I always order the same grocery essentials on Blinkit app. Never bother looking at other categories because I just want my regular list done fast. Context: Pune, often buying baby products. Observation #1: came up while reordering staples.",
+        "rating": 3.0
+      },
+      {
+        "review_id": "seed-playstore-00005",
+        "source": "playstore",
+        "text": "Search only works if I already know the product name. If I want to explore baby products I don't know where to start. Happens every weekend order. Context: Chennai, often buying health. Observation #6: came up while reordering staples.",
+        "rating": 2.0
+      }
+    ],
+    "affected_user_segment": [
+      "Pet Owners",
+      "Frequent users",
+      "Working Professionals",
+      "Parents",
+      "Health-conscious users",
+      "Students",
+      "New users",
+      "Occasional shoppers"
+    ],
+    "business_metric_affected": "% of Monthly Active Customers who purchase from at least one NEW category / month",
+    "estimated_impact": "High — focusing interviews where latent demand exists improves learning velocity",
+    "confidence_score": 0.78,
+    "research_questions": [
+      "Which trigger (life event, stock-out elsewhere, discount, recommendation) converts willingness into trial?",
+      "Do willing segments differ in the information they need pre-trial?"
+    ],
+    "root_cause": "Willingness is conditional and unevenly distributed across segments.",
+    "business_value": "Raises research efficiency for Growth by focusing on segments most likely to move the new-category MAC metric."
+  }
+]

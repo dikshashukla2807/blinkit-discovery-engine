@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.pytest_cache/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Large local model artifacts (keep JSON insights)
+backend/data/processed/embeddings.npz
+backend/data/processed/cluster_model.joblib
+
+# Optional: uncomment to ignore raw scrapes
+# backend/data/raw/
