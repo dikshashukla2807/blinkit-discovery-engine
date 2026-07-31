@@ -216,13 +216,33 @@ Open [http://localhost:5173](http://localhost:5173). Vite proxies `/api` → Fas
 
 ---
 
-## Deployment (Vercel)
+## Deployment (Netlify — recommended for the dashboard)
+
+Netlify hosts the **static SPA**. There is no FastAPI process on Netlify, so the UI reads precomputed JSON from `/data/*.json`.
+
+1. Commit `backend/data/processed/*.json` (run the pipeline locally first).  
+2. Push to GitHub and import the repo in Netlify.  
+3. Build settings come from `netlify.toml`:
+   - syncs artifacts → `frontend/public/data`
+   - sets `VITE_STATIC_API=true`
+   - publishes `frontend/dist`
+4. Redeploy. Overview / Themes / Evidence should load without `/api` 404s.
+
+Local static preview (same mode as Netlify):
+
+```bash
+cd frontend
+npm run sync-data
+npm run dev:static
+```
+
+## Deployment (Vercel — optional API)
 
 1. Push this repo to GitHub.  
 2. Import into Vercel.  
 3. Ensure `backend/data/processed/*.json` is present in the repo (run the pipeline before deploy).  
 4. Set Root as repository root (`vercel.json` builds `frontend/` and routes `/api` to `api/index.py`).  
-5. For production API URL differences, set `VITE_API_BASE` if frontend and API are split.
+5. Do **not** set `VITE_STATIC_API` if you want the live FastAPI routes.
 
 > Note: Heavy ML artifacts (`embeddings.npz`, `cluster_model.joblib`) are optional at runtime; the API serves precomputed JSON insights.
 

@@ -4,8 +4,11 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
+    "sync-data": "node ../scripts/sync-static-data.mjs",
     "dev": "vite",
+    "dev:static": "npm run sync-data && vite --mode static",
     "build": "vite build",
+    "build:netlify": "npm run sync-data && vite build",
     "preview": "vite preview"
   },
   "dependencies": {

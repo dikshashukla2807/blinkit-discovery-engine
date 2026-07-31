@@ -1,21 +1,17 @@
-# Frontend SPA on Netlify. API artifacts are precomputed JSON under backend/data/processed.
-# Pin Python so any accidental pip install does not use 3.14 (no scipy wheels → Fortran build failure).
+# Netlify hosts the React SPA + precomputed research JSON (no FastAPI process).
+# Data is synced from backend/data/processed → frontend/public/data before build.
 
 [build]
   base = "."
-  command = "cd frontend && npm ci && npm run build"
+  command = "node scripts/sync-static-data.mjs && cd frontend && npm ci && npm run build"
   publish = "frontend/dist"
 
   [build.environment]
     PYTHON_VERSION = "3.12"
     NODE_VERSION = "20"
+    VITE_STATIC_API = "true"
 
-[[redirects]]
-  from = "/api/*"
-  to = "/.netlify/functions/:splat"
-  status = 200
-  force = false
-
+# SPA fallback. Existing files under /data/*.json are served as-is (force is not set).
 [[redirects]]
   from = "/*"
   to = "/index.html"
