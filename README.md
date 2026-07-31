@@ -148,9 +148,18 @@ python -m venv .venv
 # macOS / Linux
 source .venv/bin/activate
 
+# Runtime API deps (also used by Netlify/Vercel — no scipy)
 pip install -r requirements.txt
+
+# Full data + AI pipeline (includes scipy / scikit-learn — use Python 3.11 or 3.12)
+pip install -r requirements-pipeline.txt
 python -m pipeline.run_pipeline --target 4000
 ```
+
+> **Deploy note:** Root `requirements.txt` is intentionally slim (no `scipy`).  
+> Netlify was failing on Python 3.14 because SciPy has no wheels there and needs a Fortran compiler.  
+> `netlify.toml` pins `PYTHON_VERSION=3.12`. Heavy ML deps stay in `backend/requirements-pipeline.txt` (local/CI only).
+
 
 Live collection (optional):
 
@@ -247,5 +256,6 @@ Clustering documents are intentionally **problem-boosted** (discovery, trust, ha
 
 Internal educational / Product Management Graduate Program project inspired by Blinkit’s growth metric.  
 Not an official Blinkit product. Use public data responsibly and respect platform Terms of Service.
-#   b l i n k i t - d i s c o v e r y - e n g i n e  
+#   b l i n k i t - d i s c o v e r y - e n g i n e 
+ 
  

@@ -1,2 +1,2 @@
-# Vercel / root install mirror
+# Deploy runtime (Netlify / Vercel). Keep free of scipy — no Fortran build.
 -r backend/requirements.txt
